@@ -22,7 +22,10 @@ Built with **HTML**, **CSS**, and **JavaScript**, featuring interactive sections
 
 ## 🖼 Demo
 
-👉 **Live Demo:** [Click Here](#) 
+
+👉 **Live Demo:** [Click Here](https://fsafiya187.github.io/Santa-Shop/) 
+
+
 ---
 
 ## 🛠️ Tech Stack
